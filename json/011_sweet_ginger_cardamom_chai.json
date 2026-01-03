@@ -1,0 +1,96 @@
+{
+  "name": "Sweet Ginger Cardamom Chai",
+  "portion": 8.0,
+  "root": "step_1",
+  "ingredients": [
+    {
+      "id": "ingredient_143",
+      "type": "ingredient",
+      "name": "Whole Milk",
+      "amount": 6.0,
+      "unit": "oz"
+    },
+    {
+      "id": "ingredient_144",
+      "type": "ingredient",
+      "name": "Water",
+      "amount": 2.0,
+      "unit": "oz"
+    },
+    {
+      "id": "ingredient_145",
+      "type": "ingredient",
+      "name": "Ground Ginger",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_146",
+      "type": "ingredient",
+      "name": "Ground Cardamom",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_147",
+      "type": "ingredient",
+      "name": "Fresh Ginger (Optional)",
+      "amount": 3.0,
+      "unit": "slices"
+    },
+    {
+      "id": "ingredient_148",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 0.1,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_149",
+      "type": "ingredient",
+      "name": "Honey",
+      "amount": 1.0,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_150",
+      "type": "ingredient",
+      "name": "Black Tea",
+      "amount": 1.0,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Add to Sauce Pan and whisk till 185F -- don't let milk burn onto pan. (Add honey and salt to taste)",
+      "inputs": [
+        "ingredient_143",
+        "ingredient_144",
+        "ingredient_145",
+        "ingredient_146",
+        "ingredient_147",
+        "ingredient_148",
+        "ingredient_149"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Add tsp high quality black tea to strainer. Pour hot spiced milk through tea and let steep in mug for 2-3 minutes",
+      "inputs": [
+        "ingredient_143",
+        "ingredient_144",
+        "ingredient_145",
+        "ingredient_146",
+        "ingredient_147",
+        "ingredient_148",
+        "ingredient_149",
+        "ingredient_150"
+      ],
+      "column": 9
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "name": "Protein Chia Pancakes (Imperial)",
+  "portion": 4,
+  "root": "step_3",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Whey Protein",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Chia Seeds",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Flax Seeds",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Millet Flour",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "All-Purpose Flour",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Baking Soda",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Powdered Sugar",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Water",
+      "amount": 0.5,
+      "unit": "cup",
+      "notes": "minus 1 tbsp (7 tbsp total)"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Apple Cider Vinegar",
+      "amount": 2,
+      "unit": "tsp",
+      "notes": "added separately right before cooking"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Grapeseed Oil or Beef Tallow",
+      "amount": 1.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Combine dry ingredients",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Add water and mix",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Fold in vinegar right before cooking",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Add oil/tallow to pan, portion 4 cakes, cover and cook 2.5 min on low flame, flip and cook another 2.5 min",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11"
+      ],
+      "column": 11
+    }
+  ]
+}

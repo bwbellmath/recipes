@@ -1,0 +1,172 @@
+{
+  "name": "Jerk Seasoning Paste",
+  "portion": 1,
+  "root": "step_1",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Scallions",
+      "amount": 6,
+      "unit": "whole",
+      "notes": "chopped"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Fresh Thyme or Dried",
+      "amount": 20,
+      "unit": "g",
+      "notes": "or 8g dried"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Ground Allspice",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Scotch Bonnet or Habanero",
+      "amount": 9,
+      "unit": "g",
+      "notes": "6-12g to taste"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Garlic",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Ginger",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Brown Sugar",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Soy Sauce",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Lime Juice",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Vinegar",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_12",
+      "type": "ingredient",
+      "name": "Black Pepper",
+      "amount": 3,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_13",
+      "type": "ingredient",
+      "name": "Cinnamon",
+      "amount": 1,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_14",
+      "type": "ingredient",
+      "name": "Nutmeg",
+      "amount": 1,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_15",
+      "type": "ingredient",
+      "name": "Cloves",
+      "amount": 0.5,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_16",
+      "type": "ingredient",
+      "name": "Neutral Oil",
+      "amount": 30,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Blend all ingredients to paste",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Use to marinate chicken/pork 4-24 hr, or use as roast rub",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16"
+      ],
+      "column": 9
+    }
+  ]
+}

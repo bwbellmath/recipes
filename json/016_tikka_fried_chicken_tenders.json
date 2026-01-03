@@ -1,0 +1,444 @@
+{
+  "name": "Tikka Fried Chicken Tenders",
+  "portion": 4,
+  "root": "step_10",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Chicken Tenders",
+      "amount": 900,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Plain Whole-Milk Yogurt",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Ginger",
+      "amount": 15,
+      "unit": "g",
+      "notes": "finely grated"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Garlic",
+      "amount": 12,
+      "unit": "g",
+      "notes": "finely grated"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Lemon Juice",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 12,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Sugar",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Garam Masala",
+      "amount": 8,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Ground Cumin",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Ground Coriander",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Smoked Paprika",
+      "amount": 4,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_12",
+      "type": "ingredient",
+      "name": "Turmeric",
+      "amount": 3,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_13",
+      "type": "ingredient",
+      "name": "Cayenne",
+      "amount": 2,
+      "unit": "g",
+      "notes": "optional"
+    },
+    {
+      "id": "ingredient_14",
+      "type": "ingredient",
+      "name": "Neutral Oil",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_15",
+      "type": "ingredient",
+      "name": "All-Purpose Flour",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_16",
+      "type": "ingredient",
+      "name": "Cornstarch",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_17",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 8,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_18",
+      "type": "ingredient",
+      "name": "Baking Powder",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_19",
+      "type": "ingredient",
+      "name": "Garlic Powder",
+      "amount": 4,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_20",
+      "type": "ingredient",
+      "name": "Onion Powder",
+      "amount": 4,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_21",
+      "type": "ingredient",
+      "name": "Black Pepper",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_22",
+      "type": "ingredient",
+      "name": "Large Eggs",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_23",
+      "type": "ingredient",
+      "name": "Milk or Buttermilk",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_24",
+      "type": "ingredient",
+      "name": "Neutral Frying Oil",
+      "amount": 1,
+      "unit": "L",
+      "notes": "peanut or canola"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Mix yogurt, ginger, garlic, lemon juice, salt, sugar, garam masala, cumin, coriander, paprika, turmeric, cayenne, oil",
+      "inputs": [
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Add chicken, marinate 4-24 hr (keep cold)",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Whisk flour, cornstarch, salt, baking powder, garlic powder, onion powder, black pepper",
+      "inputs": [
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Whisk eggs and milk smooth",
+      "inputs": [
+        "ingredient_22",
+        "ingredient_23"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Heat oil to 175-182°C (350-360°F)",
+      "inputs": [
+        "ingredient_24"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "Dredge chicken in flour mix",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_6",
+      "type": "step",
+      "operation": "Dip in egg wash",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_7",
+      "type": "step",
+      "operation": "Back in flour",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23"
+      ],
+      "column": 12
+    },
+    {
+      "id": "step_8",
+      "type": "step",
+      "operation": "Rest 10 min to hydrate crust",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23"
+      ],
+      "column": 13
+    },
+    {
+      "id": "step_9",
+      "type": "step",
+      "operation": "Fry 3-5 min to 74°C (165°F) internal",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23",
+        "ingredient_24"
+      ],
+      "column": 14
+    },
+    {
+      "id": "step_10",
+      "type": "step",
+      "operation": "Drain on rack, salt immediately",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23",
+        "ingredient_24"
+      ],
+      "column": 15
+    }
+  ]
+}

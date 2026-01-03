@@ -1,0 +1,131 @@
+{
+  "name": "Protein Chia Pancakes (Baking Powder)",
+  "portion": 4,
+  "root": "step_2",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Whey Protein",
+      "amount": 7,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Chia Seeds",
+      "amount": 11,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Flax Seeds",
+      "amount": 7,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Millet Flour",
+      "amount": 7,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "All-Purpose Flour",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Baking Powder",
+      "amount": 2,
+      "unit": "g",
+      "notes": "~1/2 tsp, double-acting"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 1,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Powdered Sugar",
+      "amount": 3,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Water",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Grapeseed Oil or Beef Tallow",
+      "amount": 7,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Combine dry ingredients",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Add water and mix until just combined",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Add oil/tallow to pan, portion 4 cakes, cover and cook 2.5 min on low flame, flip and cook another 2.5 min",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10"
+      ],
+      "column": 10
+    }
+  ]
+}

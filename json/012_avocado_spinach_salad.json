@@ -1,0 +1,153 @@
+{
+  "name": "Avocado Spinach Salad",
+  "portion": 8.0,
+  "root": "step_5",
+  "ingredients": [
+    {
+      "id": "ingredient_154",
+      "type": "ingredient",
+      "name": "Baby Spinach",
+      "amount": 1.0,
+      "unit": "Package"
+    },
+    {
+      "id": "ingredient_155",
+      "type": "ingredient",
+      "name": "Black Beans (Canned)",
+      "amount": 0.33,
+      "unit": "can"
+    },
+    {
+      "id": "ingredient_156",
+      "type": "ingredient",
+      "name": "Corn (Canned)",
+      "amount": 0.5,
+      "unit": "can"
+    },
+    {
+      "id": "ingredient_157",
+      "type": "ingredient",
+      "name": "Avocado",
+      "amount": 1.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_158",
+      "type": "ingredient",
+      "name": "Shallot (Small)",
+      "amount": 1.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_159",
+      "type": "ingredient",
+      "name": "Tomato",
+      "amount": 0.5,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_160",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_161",
+      "type": "ingredient",
+      "name": "Lime",
+      "amount": 1.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_162",
+      "type": "ingredient",
+      "name": "Pepper",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_163",
+      "type": "ingredient",
+      "name": "Honey",
+      "amount": 1.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_164",
+      "type": "ingredient",
+      "name": "Olive Oil",
+      "amount": 1.5,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Wash/Dry",
+      "inputs": [
+        "ingredient_154"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Drain",
+      "inputs": [
+        "ingredient_155",
+        "ingredient_156"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Slice very thin/mince",
+      "inputs": [
+        "ingredient_157",
+        "ingredient_158",
+        "ingredient_159"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Juice",
+      "inputs": [
+        "ingredient_161"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Freshly Ground",
+      "inputs": [
+        "ingredient_162"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "Combine in large bowl and then mix agressively (I recommend getting your hands dirty) to combine and slightly mash the avocado and black beans",
+      "inputs": [
+        "ingredient_154",
+        "ingredient_155",
+        "ingredient_156",
+        "ingredient_157",
+        "ingredient_158",
+        "ingredient_159",
+        "ingredient_160",
+        "ingredient_161",
+        "ingredient_162",
+        "ingredient_163",
+        "ingredient_164"
+      ],
+      "column": 9
+    }
+  ]
+}

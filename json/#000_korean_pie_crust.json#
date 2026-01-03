@@ -1,0 +1,447 @@
+{
+  "name": "Korean Pie Crust",
+  "portion": 2.0,
+  "root": "step_17",
+  "ingredients": [
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Pastry Flour",
+      "amount": 200.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 3.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Sugar",
+      "amount": 30.0,
+      "unit": "g"
+    },
+n    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Butter (Cold)",
+      "amount": 130.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Water (Cold)",
+      "amount": 35.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Moon Cookies (Oma)",
+      "amount": 32.0,
+      "unit": "Cookies"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Butter",
+      "amount": 2.0,
+      "unit": "stick"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Convectioner's Sugar",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_12",
+      "type": "ingredient",
+      "name": "Almond Extract",
+      "amount": 1.0,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_13",
+      "type": "ingredient",
+      "name": "Flour",
+      "amount": 2.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_14",
+      "type": "ingredient",
+      "name": "Almond Flour",
+      "amount": 1.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_15",
+      "type": "ingredient",
+      "name": "Water (cold)",
+      "amount": 1.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_17",
+      "type": "ingredient",
+      "name": "Moon Cookie Frosting (Oma)",
+      "amount": 32.0,
+      "unit": "Cookies"
+    },
+    {
+      "id": "ingredient_18",
+      "type": "ingredient",
+      "name": "Semi-Sweet chocolate pieces",
+      "amount": 1.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_19",
+      "type": "ingredient",
+      "name": "Shortening or Butter",
+      "amount": 1.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_20",
+      "type": "ingredient",
+      "name": "Light Corn Syrup",
+      "amount": 3.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_21",
+      "type": "ingredient",
+      "name": "Milk",
+      "amount": 2.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_22",
+      "type": "ingredient",
+      "name": "Vanilla Extract",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_23",
+      "type": "ingredient",
+      "name": "Rum Extract",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_26",
+      "type": "ingredient",
+      "name": "Pastry Flour",
+      "amount": 1.5,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_27",
+      "type": "ingredient",
+      "name": "Baking Powder",
+      "amount": 2.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_28",
+      "type": "ingredient",
+      "name": "Margarine (Butter)",
+      "amount": 0.75,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_29",
+      "type": "ingredient",
+      "name": "Sugar",
+      "amount": 1.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_30",
+      "type": "ingredient",
+      "name": "Egg Yolk",
+      "amount": 4.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_31",
+      "type": "ingredient",
+      "name": "Vanilla",
+      "amount": 1.0,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_32",
+      "type": "ingredient",
+      "name": "Cinnamon",
+      "amount": 1.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_33",
+      "type": "ingredient",
+      "name": "Chopped nuts",
+      "amount": 1.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_34",
+      "type": "ingredient",
+      "name": "Candied Cherries",
+      "amount": 1.0,
+      "unit": "package"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Food Process till Sandy",
+      "inputs": [
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Food Process till Sandy",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Stir in double-boiler/sauce pan until combined",
+      "inputs": [
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Sift together.",
+      "inputs": [
+        "ingredient_26",
+        "ingredient_27"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Cream together (Mixer).",
+      "inputs": [
+        "ingredient_28",
+        "ingredient_29",
+        "ingredient_30",
+        "ingredient_31"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "mix and set aside",
+      "inputs": [
+        "ingredient_32",
+        "ingredient_33"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_6",
+      "type": "step",
+      "operation": "Add Water till comes together",
+      "inputs": [
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_7",
+      "type": "step",
+      "operation": "Add Water till comes together",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_8",
+      "type": "step",
+      "operation": "Mix in gently",
+      "inputs": [
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_9",
+      "type": "step",
+      "operation": "Combine slowly, chill 30 minutes",
+      "inputs": [
+        "ingredient_26",
+        "ingredient_27",
+        "ingredient_28",
+        "ingredient_29",
+        "ingredient_30",
+        "ingredient_31"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_10",
+      "type": "step",
+      "operation": "Bake at 200C for 60-65 minutes",
+      "inputs": [
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_11",
+      "type": "step",
+      "operation": "Portion into 8 equal pieces, roll out, and then each roll becomes 4 cookies",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_12",
+      "type": "step",
+      "operation": "Shape dough into 48 balls, roll each ball in nut mixture, press with flat buttered glass dipped in sugar. Place 1/3 candied cherry in center",
+      "inputs": [
+        "ingredient_26",
+        "ingredient_27",
+        "ingredient_28",
+        "ingredient_29",
+        "ingredient_30",
+        "ingredient_31",
+        "ingredient_32",
+        "ingredient_33",
+        "ingredient_34"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_13",
+      "type": "step",
+      "operation": "Bake at 350F for 18-20 minutes",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_14",
+      "type": "step",
+      "operation": "Bake 375F 8-10 minutes",
+      "inputs": [
+        "ingredient_26",
+        "ingredient_27",
+        "ingredient_28",
+        "ingredient_29",
+        "ingredient_30",
+        "ingredient_31",
+        "ingredient_32",
+        "ingredient_33",
+        "ingredient_34"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_15",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7"
+      ],
+      "column": 15
+    },
+    {
+      "id": "step_16",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 15
+    },
+    {
+      "id": "step_17",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23"
+      ],
+      "column": 15
+    }
+  ]
+}

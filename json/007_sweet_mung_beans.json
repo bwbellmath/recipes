@@ -1,0 +1,66 @@
+{
+  "name": "Sweet Mung Beans",
+  "portion": 8.0,
+  "root": "step_2",
+  "ingredients": [
+    {
+      "id": "ingredient_105",
+      "type": "ingredient",
+      "name": "Mung Beans",
+      "amount": 250.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_106",
+      "type": "ingredient",
+      "name": "Water",
+      "amount": 1000.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_107",
+      "type": "ingredient",
+      "name": "Sugar",
+      "amount": 150.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_108",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 3.0,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Pressure Cook 25 mins, pressure cool 10 minutes",
+      "inputs": [
+        "ingredient_105",
+        "ingredient_106"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Drain beans, add sugar and salt, simmer until it thickens into a paste",
+      "inputs": [
+        "ingredient_105",
+        "ingredient_106",
+        "ingredient_107",
+        "ingredient_108"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [],
+      "column": 15
+    }
+  ]
+}

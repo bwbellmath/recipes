@@ -1,0 +1,112 @@
+{
+  "name": "Sausage Gravy",
+  "portion": 4,
+  "root": "step_4",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Breakfast Sausage",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "All-Purpose Flour",
+      "amount": 35,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Whole Milk",
+      "amount": 720,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Black Pepper",
+      "amount": 3,
+      "unit": "g",
+      "notes": "more if you like"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 5,
+      "unit": "g",
+      "notes": "4-6g to taste"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Cayenne",
+      "amount": 1,
+      "unit": "g",
+      "notes": "optional"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Brown sausage, keep fat in pan",
+      "inputs": [
+        "ingredient_1"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Stir flour into fat, cook 60-90 sec",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Add milk gradually while whisking, simmer until thick",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Season with black pepper, salt, cayenne",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Serve over hot biscuits",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 12
+    }
+  ]
+}

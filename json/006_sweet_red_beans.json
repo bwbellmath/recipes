@@ -1,0 +1,71 @@
+{
+  "name": "Sweet Red Beans",
+  "portion": 8.0,
+  "root": "step_2",
+  "ingredients": [
+    {
+      "id": "ingredient_99",
+      "type": "ingredient",
+      "name": "Adzuki Beans",
+      "amount": 250.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_100",
+      "type": "ingredient",
+      "name": "Water",
+      "amount": 1000.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_101",
+      "type": "ingredient",
+      "name": "Sugar",
+      "amount": 150.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_102",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 3.0,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Pressure Cook 25 mins, pressure cool 10 minutes",
+      "inputs": [
+        "ingredient_99",
+        "ingredient_100"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Drain beans, add sugar and salt, simmer until it thickens into a paste",
+      "inputs": [
+        "ingredient_99",
+        "ingredient_100",
+        "ingredient_101",
+        "ingredient_102"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_99",
+        "ingredient_100",
+        "ingredient_101",
+        "ingredient_102"
+      ],
+      "column": 15
+    }
+  ]
+}

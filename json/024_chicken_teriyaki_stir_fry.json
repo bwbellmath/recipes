@@ -1,0 +1,229 @@
+{
+  "name": "Chicken Teriyaki Stir-Fry",
+  "portion": 4,
+  "root": "step_6",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Chicken Thighs",
+      "amount": 900,
+      "unit": "g",
+      "notes": "bite-size"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Cornstarch",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Soy Sauce",
+      "amount": 90,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Mirin",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Sake or Dry Sherry",
+      "amount": 45,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Sugar",
+      "amount": 30,
+      "unit": "g",
+      "notes": "25-35g to taste"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Ginger",
+      "amount": 10,
+      "unit": "g",
+      "notes": "grated"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Garlic",
+      "amount": 5,
+      "unit": "g",
+      "notes": "grated"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Broccoli Florets",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Mushrooms",
+      "amount": 200,
+      "unit": "g",
+      "notes": "sliced"
+    },
+    {
+      "id": "ingredient_12",
+      "type": "ingredient",
+      "name": "Carrots",
+      "amount": 150,
+      "unit": "g",
+      "notes": "thin"
+    },
+    {
+      "id": "ingredient_13",
+      "type": "ingredient",
+      "name": "Snap Peas or Zucchini",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_14",
+      "type": "ingredient",
+      "name": "Cornstarch",
+      "amount": 10,
+      "unit": "g",
+      "notes": "for optional slurry"
+    },
+    {
+      "id": "ingredient_15",
+      "type": "ingredient",
+      "name": "Water",
+      "amount": 20,
+      "unit": "g",
+      "notes": "for optional slurry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Toss chicken with cornstarch and salt",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Whisk soy sauce, mirin, sake, sugar, ginger, garlic",
+      "inputs": [
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Prep broccoli, mushrooms, carrots, snap peas",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Sear chicken in hot pan with oil until browned",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Add vegetables, stir-fry until crisp-tender",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "Pour sauce, simmer to thicken",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_6",
+      "type": "step",
+      "operation": "Add cornstarch slurry if needed for more gloss, finish with sesame seeds + sliced scallion",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 12
+    }
+  ]
+}

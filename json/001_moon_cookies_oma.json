@@ -1,0 +1,120 @@
+{
+  "name": "Moon Cookies (Oma)",
+  "portion": 50.0,
+  "root": "step_4",
+  "ingredients": [
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Butter",
+      "amount": 2.0,
+      "unit": "stick"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Convectioner's Sugar",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_12",
+      "type": "ingredient",
+      "name": "Almond Extract",
+      "amount": 1.0,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_13",
+      "type": "ingredient",
+      "name": "Flour",
+      "amount": 2.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_14",
+      "type": "ingredient",
+      "name": "Almond Flour",
+      "amount": 1.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_15",
+      "type": "ingredient",
+      "name": "Water (cold)",
+      "amount": 1.0,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Food Process till Sandy",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Add Water till comes together",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Portion into 8 equal pieces, roll out, and then each roll becomes 4 cookies",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Bake at 350F for 18-20 minutes",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 15
+    }
+  ]
+}

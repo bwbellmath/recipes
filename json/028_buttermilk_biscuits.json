@@ -1,0 +1,134 @@
+{
+  "name": "Buttermilk Biscuits",
+  "portion": 8,
+  "root": "step_5",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "All-Purpose Flour",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Baking Powder",
+      "amount": 12,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Baking Soda",
+      "amount": 3,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 8,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Butter",
+      "amount": 85,
+      "unit": "g",
+      "notes": "very cold, cubed"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Buttermilk",
+      "amount": 240,
+      "unit": "g",
+      "notes": "very cold"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Whisk flour, baking powder, baking soda, salt",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Cut cold butter into flour until pea-size",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Add cold buttermilk, stir just until shaggy",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Fold 3-4x (gentle), pat 2.5 cm thick, cut biscuits",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Chill 10 min, bake 230°C (450°F) 12-15 min",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 12
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "Brush with melted butter",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 13
+    }
+  ]
+}

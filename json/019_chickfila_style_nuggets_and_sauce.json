@@ -1,0 +1,324 @@
+{
+  "name": "Chick-fil-A-ish Nuggets + Sauce",
+  "portion": 4,
+  "root": "step_10",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Chicken Tenders or Breast Chunks",
+      "amount": 900,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Dill Pickle Juice",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Milk",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 10,
+      "unit": "g",
+      "notes": "reduce if pickle juice is salty"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Large Eggs",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Milk",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "All-Purpose Flour",
+      "amount": 260,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Powdered Sugar",
+      "amount": 40,
+      "unit": "g",
+      "notes": "optional but gives fast-food effect"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Paprika",
+      "amount": 3,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Garlic Powder",
+      "amount": 3,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_12",
+      "type": "ingredient",
+      "name": "Black Pepper",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_13",
+      "type": "ingredient",
+      "name": "Baking Powder",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_14",
+      "type": "ingredient",
+      "name": "Peanut Oil or Canola",
+      "amount": 1,
+      "unit": "L"
+    },
+    {
+      "id": "ingredient_15",
+      "type": "ingredient",
+      "name": "Mayonnaise",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_16",
+      "type": "ingredient",
+      "name": "Honey",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_17",
+      "type": "ingredient",
+      "name": "Yellow Mustard",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_18",
+      "type": "ingredient",
+      "name": "BBQ Sauce",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_19",
+      "type": "ingredient",
+      "name": "Lemon Juice",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Mix pickle juice, milk, salt",
+      "inputs": [
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Brine chicken 30-120 min, drain well",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Whisk eggs and milk",
+      "inputs": [
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Whisk flour, powdered sugar, salt, paprika, garlic powder, black pepper, baking powder",
+      "inputs": [
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Heat oil to 175-182°C (350-360°F)",
+      "inputs": [
+        "ingredient_14"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "Dredge brined chicken in flour",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_6",
+      "type": "step",
+      "operation": "Dip in egg wash",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_7",
+      "type": "step",
+      "operation": "Dredge in flour again",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13"
+      ],
+      "column": 12
+    },
+    {
+      "id": "step_8",
+      "type": "step",
+      "operation": "Fry 3-5 min to 74°C (165°F), drain, salt",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14"
+      ],
+      "column": 13
+    },
+    {
+      "id": "step_9",
+      "type": "step",
+      "operation": "Stir mayonnaise, honey, mustard, BBQ sauce, lemon juice, chill 30 min",
+      "inputs": [
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_10",
+      "type": "step",
+      "operation": "Serve nuggets with sauce",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19"
+      ],
+      "column": 14
+    }
+  ]
+}

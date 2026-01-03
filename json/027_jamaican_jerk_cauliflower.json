@@ -1,0 +1,104 @@
+{
+  "name": "Jamaican Jerk Cauliflower",
+  "portion": 4,
+  "root": "step_3",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Large Cauliflower",
+      "amount": 1,
+      "unit": "whole",
+      "notes": "cut into florets"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Neutral Oil or Coconut Oil",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Jerk Paste",
+      "amount": 75,
+      "unit": "g",
+      "notes": "60-90g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Lime Juice",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Honey",
+      "amount": 10,
+      "unit": "g",
+      "notes": "optional"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Toss cauliflower florets with oil and salt",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Whisk jerk paste, lime juice, honey",
+      "inputs": [
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Toss florets with jerk mix",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Roast at 230°C (450°F) 18-25 min, flip once until charred edges, finish with extra lime + scallions",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 10
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Three Color Desert (Vietnamese)",
+  "portion": 8.0,
+  "root": "step_2",
+  "ingredients": [
+    {
+      "id": "ingredient_118",
+      "type": "ingredient",
+      "name": "Shaved Ice",
+      "amount": 1.0,
+      "unit": "can"
+    },
+    {
+      "id": "ingredient_119",
+      "type": "ingredient",
+      "name": "Sweet Mung Beans",
+      "amount": 150.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_120",
+      "type": "ingredient",
+      "name": "Sweet Red Beans",
+      "amount": 10.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_121",
+      "type": "ingredient",
+      "name": "Coconut Milk Topping",
+      "amount": 2.0,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Add 7 grams agar powder to 1 litre of water, 200 grams sugar, 5 drops pandan essence, and 3 drops food coloring",
+      "inputs": [],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Layers: 2 tbsp shaved ice, 1 tbsp mung bean paste, 2 tbsp shaved ice, 1 tbsp green pandan jelly, 2 tbsp shaved ice, 1 tbsp red bean paste, 2 tbsp shaved ice, top with coconut milk topping",
+      "inputs": [
+        "ingredient_118",
+        "ingredient_119",
+        "ingredient_120",
+        "ingredient_121"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [],
+      "column": 15
+    }
+  ]
+}

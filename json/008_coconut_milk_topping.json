@@ -1,0 +1,56 @@
+{
+  "name": "Coconut Milk Topping",
+  "portion": 8.0,
+  "root": "step_1",
+  "ingredients": [
+    {
+      "id": "ingredient_111",
+      "type": "ingredient",
+      "name": "Coconut Milk",
+      "amount": 1.0,
+      "unit": "can"
+    },
+    {
+      "id": "ingredient_112",
+      "type": "ingredient",
+      "name": "Sugar",
+      "amount": 150.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_113",
+      "type": "ingredient",
+      "name": "Corn Starch",
+      "amount": 10.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_114",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 2.0,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Combine and stir until begins to thicken (make a slury with 2 tablespoons of the milk and the corn starch before adding to prevent clumping)",
+      "inputs": [
+        "ingredient_111",
+        "ingredient_112",
+        "ingredient_113",
+        "ingredient_114"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [],
+      "column": 15
+    }
+  ]
+}

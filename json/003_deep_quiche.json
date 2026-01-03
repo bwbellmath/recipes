@@ -1,0 +1,244 @@
+{
+  "name": "Deep Quiche",
+  "portion": 12.0,
+  "root": "step_6",
+  "ingredients": [
+    {
+      "id": "ingredient_63",
+      "type": "ingredient",
+      "name": "10\" pie crust",
+      "amount": 1.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_64",
+      "type": "ingredient",
+      "name": "Eggs",
+      "amount": 4.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_65",
+      "type": "ingredient",
+      "name": "Milk",
+      "amount": 1.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_66",
+      "type": "ingredient",
+      "name": "Heavy Cream",
+      "amount": 1.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_67",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 1.0,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_68",
+      "type": "ingredient",
+      "name": "Nutmeg",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_69",
+      "type": "ingredient",
+      "name": "Shallot",
+      "amount": 1.0,
+      "unit": "large"
+    },
+    {
+      "id": "ingredient_70",
+      "type": "ingredient",
+      "name": "Roma Tomato",
+      "amount": 1.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_71",
+      "type": "ingredient",
+      "name": "Okra (Fresh or Frozen Chopped)",
+      "amount": 0.75,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_72",
+      "type": "ingredient",
+      "name": "Mushroom (Sliced)",
+      "amount": 0.75,
+      "unit": "Cup"
+    },
+    {
+      "id": "ingredient_73",
+      "type": "ingredient",
+      "name": "Thai Chiles (optional)",
+      "amount": 2.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_74",
+      "type": "ingredient",
+      "name": "Garam Masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_75",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_76",
+      "type": "ingredient",
+      "name": "Fry Oil (Olive)",
+      "amount": 2.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_77",
+      "type": "ingredient",
+      "name": "Goat Cheese",
+      "amount": 84.0,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "pre-made",
+      "inputs": [
+        "ingredient_63"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Whisk till smooth",
+      "inputs": [
+        "ingredient_64",
+        "ingredient_65",
+        "ingredient_66",
+        "ingredient_67",
+        "ingredient_68"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Sautee until tender and shallots are slightly browned",
+      "inputs": [
+        "ingredient_69",
+        "ingredient_70",
+        "ingredient_71",
+        "ingredient_72",
+        "ingredient_73",
+        "ingredient_74",
+        "ingredient_75",
+        "ingredient_76"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "put veggies loosely in pie crust, sprinkle goat cheese over the top, and then cover with custard mix (eggs and dairy) up to 1/4\" below the rim of the crust.",
+      "inputs": [
+        "ingredient_63",
+        "ingredient_64",
+        "ingredient_65",
+        "ingredient_66",
+        "ingredient_67",
+        "ingredient_68",
+        "ingredient_69",
+        "ingredient_70",
+        "ingredient_71",
+        "ingredient_72",
+        "ingredient_73",
+        "ingredient_74",
+        "ingredient_75",
+        "ingredient_76",
+        "ingredient_77"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Bake at 350F for 35-45 minutes or until just the center is jiggly. (put sheet pan under the pie pan to catch spillage)",
+      "inputs": [
+        "ingredient_63",
+        "ingredient_64",
+        "ingredient_65",
+        "ingredient_66",
+        "ingredient_67",
+        "ingredient_68",
+        "ingredient_69",
+        "ingredient_70",
+        "ingredient_71",
+        "ingredient_72",
+        "ingredient_73",
+        "ingredient_74",
+        "ingredient_75",
+        "ingredient_76",
+        "ingredient_77"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "(Optional): Switch out any veggie with other options; Shishito Peppers, zuccini, broccoli, smoked salmon, chicken, spinach, etc...",
+      "inputs": [
+        "ingredient_63",
+        "ingredient_64",
+        "ingredient_65",
+        "ingredient_66",
+        "ingredient_67",
+        "ingredient_68",
+        "ingredient_69",
+        "ingredient_70",
+        "ingredient_71",
+        "ingredient_72",
+        "ingredient_73",
+        "ingredient_74",
+        "ingredient_75",
+        "ingredient_76",
+        "ingredient_77"
+      ],
+      "column": 12
+    },
+    {
+      "id": "step_6",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_63",
+        "ingredient_64",
+        "ingredient_65",
+        "ingredient_66",
+        "ingredient_67",
+        "ingredient_68",
+        "ingredient_69",
+        "ingredient_70",
+        "ingredient_71",
+        "ingredient_72",
+        "ingredient_73",
+        "ingredient_74",
+        "ingredient_75",
+        "ingredient_76",
+        "ingredient_77"
+      ],
+      "column": 15
+    }
+  ]
+}

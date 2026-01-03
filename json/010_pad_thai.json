@@ -1,0 +1,218 @@
+{
+  "name": "Pad Thai",
+  "portion": 8.0,
+  "root": "step_7",
+  "ingredients": [
+    {
+      "id": "ingredient_126",
+      "type": "ingredient",
+      "name": "Tamarind Paste",
+      "amount": 4.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_127",
+      "type": "ingredient",
+      "name": "Palm Sugar",
+      "amount": 6.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_128",
+      "type": "ingredient",
+      "name": "Fish Sauce",
+      "amount": 4.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_129",
+      "type": "ingredient",
+      "name": "Thai Chile Carlic Paste",
+      "amount": 3.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_130",
+      "type": "ingredient",
+      "name": "Dried Rice Noodles",
+      "amount": 6.0,
+      "unit": "oz"
+    },
+    {
+      "id": "ingredient_131",
+      "type": "ingredient",
+      "name": "Warm Water",
+      "amount": 8.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_132",
+      "type": "ingredient",
+      "name": "Vegetable Oil (Canola)",
+      "amount": 4.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_133",
+      "type": "ingredient",
+      "name": "Garlic (Diced)",
+      "amount": 4.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_134",
+      "type": "ingredient",
+      "name": "Shallots (Sliced)",
+      "amount": 4.0,
+      "unit": "cloves"
+    },
+    {
+      "id": "ingredient_135",
+      "type": "ingredient",
+      "name": "Green Onions/Chinese Chives",
+      "amount": 4.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_136",
+      "type": "ingredient",
+      "name": "Thai Chiles",
+      "amount": 3.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_137",
+      "type": "ingredient",
+      "name": "Eggs (Beaten)",
+      "amount": 3.0,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_138",
+      "type": "ingredient",
+      "name": "Bean Sprouts",
+      "amount": 2.0,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_139",
+      "type": "ingredient",
+      "name": "Protein",
+      "amount": 6.0,
+      "unit": "oz"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Simmer until palm sugar is completely dissolved",
+      "inputs": [
+        "ingredient_126",
+        "ingredient_127",
+        "ingredient_128",
+        "ingredient_129"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "30 minute pre-soak -- drain and set aside",
+      "inputs": [
+        "ingredient_130",
+        "ingredient_131"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "In a wok or sautee pan, heat veggie oil, add aromatics and fry until fragrant and garlic is browning",
+      "inputs": [
+        "ingredient_132",
+        "ingredient_133",
+        "ingredient_134",
+        "ingredient_135"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Drain beans, add sugar and salt, simmer until it thickens into a paste",
+      "inputs": [
+        "ingredient_126",
+        "ingredient_127",
+        "ingredient_128",
+        "ingredient_129"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Add thai chiles to aromatics, wait 1 minute, then add eggs to side of wok and soft-scramble.",
+      "inputs": [
+        "ingredient_132",
+        "ingredient_133",
+        "ingredient_134",
+        "ingredient_135",
+        "ingredient_136",
+        "ingredient_137"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "Add Noodles, Sauce, Beansprouts, and Protein to wok and begin tossing noodles until all sauce is absorbed (for softer noodles, add 2-4 tablespoons of water with sauce)",
+      "inputs": [
+        "ingredient_126",
+        "ingredient_127",
+        "ingredient_128",
+        "ingredient_129",
+        "ingredient_130",
+        "ingredient_131",
+        "ingredient_132",
+        "ingredient_133",
+        "ingredient_134",
+        "ingredient_135",
+        "ingredient_136",
+        "ingredient_137",
+        "ingredient_138",
+        "ingredient_139"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_6",
+      "type": "step",
+      "operation": "Thai Chile Garlic Paste Brands: Sate King",
+      "inputs": [
+        "ingredient_127",
+        "ingredient_128",
+        "ingredient_129",
+        "ingredient_130",
+        "ingredient_131",
+        "ingredient_132",
+        "ingredient_133",
+        "ingredient_134",
+        "ingredient_135"
+      ],
+      "column": 12
+    },
+    {
+      "id": "step_7",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_126",
+        "ingredient_127",
+        "ingredient_128",
+        "ingredient_129"
+      ],
+      "column": 15
+    }
+  ]
+}

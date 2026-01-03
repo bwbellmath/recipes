@@ -1,0 +1,155 @@
+{
+  "name": "Tangy Coleslaw",
+  "portion": 6,
+  "root": "step_3",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Green Cabbage",
+      "amount": 700,
+      "unit": "g",
+      "notes": "very thin slice"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Carrot",
+      "amount": 120,
+      "unit": "g",
+      "notes": "grated"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Scallions",
+      "amount": 60,
+      "unit": "g",
+      "notes": "sliced"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Mayonnaise",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Sour Cream or Plain Yogurt",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Apple Cider Vinegar",
+      "amount": 35,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Lemon Juice",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Dijon Mustard",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Sugar or Honey",
+      "amount": 6,
+      "unit": "g",
+      "notes": "optional, or 10g honey"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Black Pepper",
+      "amount": 2,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Toss cabbage, carrot, scallions with salt, rest 15 min, squeeze lightly, drain",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Whisk mayonnaise, sour cream, vinegar, lemon juice, Dijon, sugar, black pepper",
+      "inputs": [
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Toss dressing with cabbage mix",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Chill 30-120 min, toss again, adjust vinegar/salt",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11"
+      ],
+      "column": 10
+    }
+  ]
+}

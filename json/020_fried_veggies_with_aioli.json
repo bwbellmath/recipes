@@ -1,0 +1,240 @@
+{
+  "name": "Fried Veggies with Aioli",
+  "portion": 4,
+  "root": "step_7",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Green Beans",
+      "amount": 300,
+      "unit": "g",
+      "notes": "trimmed"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Zucchini",
+      "amount": 300,
+      "unit": "g",
+      "notes": "thick sticks"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Mushrooms",
+      "amount": 200,
+      "unit": "g",
+      "notes": "halved"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "All-Purpose Flour",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Cornstarch",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Baking Powder",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "Black Pepper",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Large Egg",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Ice-Cold Sparkling Water",
+      "amount": 180,
+      "unit": "g",
+      "notes": "or very cold water"
+    },
+    {
+      "id": "ingredient_12",
+      "type": "ingredient",
+      "name": "Neutral Frying Oil",
+      "amount": 1,
+      "unit": "L"
+    },
+    {
+      "id": "ingredient_13",
+      "type": "ingredient",
+      "name": "Mayonnaise",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_14",
+      "type": "ingredient",
+      "name": "Lemon Juice",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_15",
+      "type": "ingredient",
+      "name": "Dijon Mustard",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_16",
+      "type": "ingredient",
+      "name": "Black Pepper",
+      "amount": 1,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Toss vegetables with salt, rest 10 min, blot dry",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Whisk flour, cornstarch, salt, baking powder, black pepper",
+      "inputs": [
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Whisk egg and sparkling water briefly (lumpy is fine)",
+      "inputs": [
+        "ingredient_10",
+        "ingredient_11"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Combine batter (flour mix + egg mixture)",
+      "inputs": [
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Heat oil to 182-190°C (360-375°F)",
+      "inputs": [
+        "ingredient_12"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "Dip vegetables in batter, fry in small batches until crisp, drain, salt",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_6",
+      "type": "step",
+      "operation": "Stir mayonnaise, lemon juice, Dijon, black pepper",
+      "inputs": [
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_7",
+      "type": "step",
+      "operation": "Serve fried vegetables with aioli",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16"
+      ],
+      "column": 11
+    }
+  ]
+}

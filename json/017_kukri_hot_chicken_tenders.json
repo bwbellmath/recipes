@@ -1,0 +1,396 @@
+{
+  "name": "Kukri Hot Chicken Tenders",
+  "portion": 4,
+  "root": "step_8",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Chicken Tenders",
+      "amount": 900,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Plain Yogurt",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 12,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Lemon Juice",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Garlic",
+      "amount": 10,
+      "unit": "g",
+      "notes": "grated"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Ginger",
+      "amount": 10,
+      "unit": "g",
+      "notes": "grated"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Ground Cumin",
+      "amount": 5,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_8",
+      "type": "ingredient",
+      "name": "Ground Coriander",
+      "amount": 5,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_9",
+      "type": "ingredient",
+      "name": "All-Purpose Flour",
+      "amount": 240,
+      "unit": "g",
+      "notes": "for dredge"
+    },
+    {
+      "id": "ingredient_10",
+      "type": "ingredient",
+      "name": "Cornstarch",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_11",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 8,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_12",
+      "type": "ingredient",
+      "name": "Baking Powder",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_13",
+      "type": "ingredient",
+      "name": "Garlic Powder",
+      "amount": 4,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_14",
+      "type": "ingredient",
+      "name": "Onion Powder",
+      "amount": 4,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_15",
+      "type": "ingredient",
+      "name": "Black Pepper",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_16",
+      "type": "ingredient",
+      "name": "Neutral Frying Oil",
+      "amount": 1,
+      "unit": "L"
+    },
+    {
+      "id": "ingredient_17",
+      "type": "ingredient",
+      "name": "Hot Frying Oil",
+      "amount": 90,
+      "unit": "g",
+      "notes": "from fryer, off-heat"
+    },
+    {
+      "id": "ingredient_18",
+      "type": "ingredient",
+      "name": "Kashmiri Chili Powder",
+      "amount": 18,
+      "unit": "g",
+      "notes": "or mild chili"
+    },
+    {
+      "id": "ingredient_19",
+      "type": "ingredient",
+      "name": "Cayenne",
+      "amount": 4,
+      "unit": "g",
+      "notes": "to taste"
+    },
+    {
+      "id": "ingredient_20",
+      "type": "ingredient",
+      "name": "Smoked Paprika",
+      "amount": 3,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_21",
+      "type": "ingredient",
+      "name": "Ground Cumin",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_22",
+      "type": "ingredient",
+      "name": "Ground Coriander",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_23",
+      "type": "ingredient",
+      "name": "Garlic Powder",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_24",
+      "type": "ingredient",
+      "name": "Brown Sugar",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_25",
+      "type": "ingredient",
+      "name": "Kosher Salt",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_26",
+      "type": "ingredient",
+      "name": "Apple Cider Vinegar",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Mix yogurt, salt, lemon juice, garlic, ginger, cumin, coriander",
+      "inputs": [
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Add chicken, marinate 4-24 hr",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Whisk flour, cornstarch, salt, baking powder, garlic powder, onion powder, black pepper",
+      "inputs": [
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Heat oil to 175-182°C",
+      "inputs": [
+        "ingredient_16"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_4",
+      "type": "step",
+      "operation": "Dredge marinated chicken in flour mix, fry until done, drain",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_5",
+      "type": "step",
+      "operation": "Whisk hot oil, chili powder, cayenne, paprika, cumin, coriander, garlic powder, sugar, salt, vinegar into glossy paste",
+      "inputs": [
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23",
+        "ingredient_24",
+        "ingredient_25",
+        "ingredient_26"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_6",
+      "type": "step",
+      "operation": "Brush or toss hot tenders in lacquer",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23",
+        "ingredient_24",
+        "ingredient_25",
+        "ingredient_26"
+      ],
+      "column": 11
+    },
+    {
+      "id": "step_7",
+      "type": "step",
+      "operation": "Rest 2 min",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23",
+        "ingredient_24",
+        "ingredient_25",
+        "ingredient_26"
+      ],
+      "column": 12
+    },
+    {
+      "id": "step_8",
+      "type": "step",
+      "operation": "Serve immediately",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7",
+        "ingredient_8",
+        "ingredient_9",
+        "ingredient_10",
+        "ingredient_11",
+        "ingredient_12",
+        "ingredient_13",
+        "ingredient_14",
+        "ingredient_15",
+        "ingredient_16",
+        "ingredient_17",
+        "ingredient_18",
+        "ingredient_19",
+        "ingredient_20",
+        "ingredient_21",
+        "ingredient_22",
+        "ingredient_23",
+        "ingredient_24",
+        "ingredient_25",
+        "ingredient_26"
+      ],
+      "column": 13
+    }
+  ]
+}

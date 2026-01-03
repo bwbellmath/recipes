@@ -1,0 +1,118 @@
+{
+  "name": "Moo-Ping-Marinade (Beef, Chicken, Shrimp, etc...)",
+  "portion": 8.0,
+  "root": "step_2",
+  "ingredients": [
+    {
+      "id": "ingredient_88",
+      "type": "ingredient",
+      "name": "Soy Sauce",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "id": "ingredient_89",
+      "type": "ingredient",
+      "name": "Fish Sauce",
+      "amount": 2.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_90",
+      "type": "ingredient",
+      "name": "Lime Juice",
+      "amount": 3.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_91",
+      "type": "ingredient",
+      "name": "Palm Sugar",
+      "amount": 4.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_92",
+      "type": "ingredient",
+      "name": "Garlic (Grated)",
+      "amount": 6.0,
+      "unit": "Cloves"
+    },
+    {
+      "id": "ingredient_93",
+      "type": "ingredient",
+      "name": "Lemongrass (Thick Sliced)",
+      "amount": 2.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_94",
+      "type": "ingredient",
+      "name": "Ginger (grated)",
+      "amount": 2.0,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ingredient_95",
+      "type": "ingredient",
+      "name": "Coriander (Ground)",
+      "amount": 2.0,
+      "unit": "tsp"
+    },
+    {
+      "id": "ingredient_96",
+      "type": "ingredient",
+      "name": "Turmeric (Grated)",
+      "amount": 1.0,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Stir under heat in sauce pan until palm sugar is disolved",
+      "inputs": [
+        "ingredient_88",
+        "ingredient_89",
+        "ingredient_90",
+        "ingredient_91",
+        "ingredient_92",
+        "ingredient_93",
+        "ingredient_94",
+        "ingredient_95",
+        "ingredient_96"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Fish Sauce Brands: Tiparos, Squid Brand, Red Boat, or",
+      "inputs": [
+        "ingredient_89",
+        "ingredient_90",
+        "ingredient_91",
+        "ingredient_92",
+        "ingredient_93",
+        "ingredient_94",
+        "ingredient_95"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_88",
+        "ingredient_89",
+        "ingredient_90",
+        "ingredient_91",
+        "ingredient_92",
+        "ingredient_93"
+      ],
+      "column": 15
+    }
+  ]
+}

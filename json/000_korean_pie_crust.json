@@ -1,0 +1,95 @@
+{
+  "name": "Korean Pie Crust",
+  "portion": 2.0,
+  "root": "step_3",
+  "ingredients": [
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Pastry Flour",
+      "amount": 200.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Salt",
+      "amount": 3.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_5",
+      "type": "ingredient",
+      "name": "Sugar",
+      "amount": 30.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_6",
+      "type": "ingredient",
+      "name": "Butter (Cold)",
+      "amount": 130.0,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_7",
+      "type": "ingredient",
+      "name": "Water (Cold)",
+      "amount": 35.0,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Food Process till Sandy",
+      "inputs": [
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Add Water till comes together",
+      "inputs": [
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Bake at 200C for 60-65 minutes",
+      "inputs": [
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7"
+      ],
+      "column": 10
+    },
+    {
+      "id": "step_3",
+      "type": "step",
+      "operation": "Pastry",
+      "inputs": [
+        "ingredient_3",
+        "ingredient_4",
+        "ingredient_5",
+        "ingredient_6",
+        "ingredient_7"
+      ],
+      "column": 15
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Remineralized DI Water",
+  "portion": 1,
+  "root": "step_2",
+  "ingredients": [
+    {
+      "id": "ingredient_1",
+      "type": "ingredient",
+      "name": "Deionized or RO Water",
+      "amount": 18.9,
+      "unit": "L",
+      "notes": "5 gallons"
+    },
+    {
+      "id": "ingredient_2",
+      "type": "ingredient",
+      "name": "Sodium Bicarbonate (NaHCO3)",
+      "amount": 1.6,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_3",
+      "type": "ingredient",
+      "name": "Potassium Bicarbonate (KHCO3)",
+      "amount": 0.8,
+      "unit": "g"
+    },
+    {
+      "id": "ingredient_4",
+      "type": "ingredient",
+      "name": "Magnesium Sulfate Heptahydrate (MgSO4·7H2O)",
+      "amount": 2.5,
+      "unit": "g",
+      "notes": "Epsom salt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_0",
+      "type": "step",
+      "operation": "Dissolve sodium bicarbonate, potassium bicarbonate, magnesium sulfate fully (add one at a time)",
+      "inputs": [
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4"
+      ],
+      "column": 8
+    },
+    {
+      "id": "step_1",
+      "type": "step",
+      "operation": "Add to DI water, rest 10 min, cap",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4"
+      ],
+      "column": 9
+    },
+    {
+      "id": "step_2",
+      "type": "step",
+      "operation": "Label and date",
+      "inputs": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3",
+        "ingredient_4"
+      ],
+      "column": 10
+    }
+  ]
+}
